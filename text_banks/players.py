@@ -179,6 +179,6 @@ MATCH_REPORTS = [
 
 #     "{title}The scouting report is in: {best_team} struck gold with {best[1].name} at {best[1].points:.0f} fantasy points. {worst_team} struck complete doodoo dogshit with {worst[1].name} at {worst[1].points:.0f}."
 # ]
-    "{title} **Highest scoring player (fpts): {best[1].name} ({best_team}) with {best[1].points}.\n **Lowest scoring uninjured player (fpts): {worst[1].name} ({worst_team}) with {worst[1].points}"
+    "{title}**Highest scoring player** (fpts): {best[1].name} ({best_team}) with **{best[1].points:.0f}** fpts.\n**Lowest scoring uninjured player** (fpts): {worst[1].name} ({worst_team}) with **{worst[1].points:.0f}** fpts"
 ]
 

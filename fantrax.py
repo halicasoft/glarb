@@ -84,7 +84,7 @@ class Fantrax(commands.Cog):
         report_template = random.choice(list(MATCH_REPORTS))
         intro = random.choice(list(fetch_dialogue))
         message = report_template.format(
-            title=f"**League report for {dt_yday}:**\n",
+            title=f"**__League report for {dt_yday}:__**\n",
             intro=intro,
             best_team=best_team,
             worst_team=worst_team,
