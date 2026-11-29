@@ -169,16 +169,16 @@ fetch_dialogue = [
     "I took a look into the LegionHoops pond:"]
 
 MATCH_REPORTS = [
-    "{title}It was a great night for {best_team}, with {best[1].name} putting up an evening-high {best[1].points:.0f} fantasy points. Meanwhile, the commissioner for {worst_team} must have their head in their hands after that performance from {worst[1].name} last night... only {worst[1].points:.0f} fantasy points. The shame of it all!",
+#     "{title}It was a great night for {best_team}, with {best[1].name} putting up an evening-high {best[1].points:.0f} fantasy points. Meanwhile, the commissioner for {worst_team} must have their head in their hands after that performance from {worst[1].name} last night... only {worst[1].points:.0f} fantasy points. The shame of it all!",
 
-    "{title}{best[1].name} went off for {best[1].points:.0f} fantasy points and {best_team} are looking goated. Over at {worst_team}, {worst[1].name} managed just {worst[1].points:.0f}. He will be killed at dawn.",
+#     "{title}{best[1].name} went off for {best[1].points:.0f} fantasy points and {best_team} are looking goated. Over at {worst_team}, {worst[1].name} managed just {worst[1].points:.0f}. He will be killed at dawn.",
 
-    "{title}The front office that drafted {best[1].name} is popping off after {best[1].points:.0f} fantasy points of pure class for {best_team}. Meanwhile over at {worst_team} HQ they are preparing a Jonestown style scenario, whose {worst[1].name} contributed a staggering {worst[1].points:.0f}.",
+#     "{title}The front office that drafted {best[1].name} is popping off after {best[1].points:.0f} fantasy points for {best_team}. Meanwhile over at {worst_team} HQ they are preparing a Jonestown style scenario, whose {worst[1].name} contributed a staggering {worst[1].points:.0f} points.",
 
-    "{title}Last night's best player: {best[1].name} ({best[1].points:.0f} fpts), carrying {best_team} on his back. Last night's worst player: {worst[1].name} ({worst[1].points:.0f} fpts), who made {worst_team} worse just by showing up.",
+#     "{title}Last night's best player: {best[1].name} ({best[1].points:.0f} fpts), putting {best_team} on his back. Last night's worst player: {worst[1].name} ({worst[1].points:.0f} fpts), who made {worst_team} worse just by showing up.",
 
-    # "{title}If you drafted {best[1].name}, big gz: {best[1].points:.0f} fantasy points last night. shoutout {best_team}. Meanwhile, Silver put out the ref job on {worst[1].name}. {worst[1].points:.0f} fantasy points????",
-
-    "{title}The scouting report is in: {best_team} struck gold with {best[1].name} at {best[1].points:.0f} fantasy points. {worst_team} struck complete doodoo dogshit with {worst[1].name} at {worst[1].points:.0f}.",
+#     "{title}The scouting report is in: {best_team} struck gold with {best[1].name} at {best[1].points:.0f} fantasy points. {worst_team} struck complete doodoo dogshit with {worst[1].name} at {worst[1].points:.0f}."
+# ]
+    "{title} **Highest scoring player (fpts): {best[1].name} ({best_team}) with {best[1].points}.\n **Lowest scoring uninjured player (fpts): {worst[1].name} ({worst_team}) with {worst[1].points}"
 ]
 

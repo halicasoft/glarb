@@ -70,15 +70,11 @@ class Fantrax(commands.Cog):
         last_player_hurt = True
         while last_player_hurt == True and rows[-1]:
             if rows[-1][-1].injured == True:
+                    print(f"Removing {rows[-1][-1].name} from consideration.")
                     rows.pop()
             else:
                 last_player_hurt = False
                 break
-        # for player in rows:
-        #     if player[-1].injured == False:
-        #         break
-        #     else:
-        #         rows.remove(rows[-1])
 
         print("Check complete")
                 
@@ -95,12 +91,7 @@ class Fantrax(commands.Cog):
             best=best,
             worst=worst
         )
-        await ctx.send(
-                            # f"**NOA recap for {dt_yday.strftime('%A')}**\n"
-                            # f"Top performer: {best[1].name} with {int(best[1].points)} points!! {best_team} fans rejoice!\n"
-                            # f"Bottom performance: {worst[1].name} with {int(worst[1].points)} points!! What a stinker!!\n"
-                        message    
-                         )
+        await ctx.send(message)
 
     
         
